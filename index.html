@@ -227,6 +227,20 @@ b,strong{color:var(--grafite)}
   .rodape{padding-bottom:40px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Depoimentos */
+.dep-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
+@media (max-width:640px){.dep-grid{grid-template-columns:1fr}}
+.dep-card{background:var(--fundo);border:1px solid var(--borda);border-radius:14px;padding:20px 20px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.dep-stars{color:var(--dourado2);font-size:.95rem;letter-spacing:.12em;line-height:1}
+.dep-txt{font-size:.95rem;color:var(--grafite);line-height:1.6}
+.dep-aut{display:flex;align-items:center;gap:10px;padding-top:10px;border-top:1px solid var(--borda)}
+.dep-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:1rem;color:#fff;flex:none;background:var(--ameixa)}
+.dep-av.d2{background:var(--dourado2)}
+.dep-av.d3{background:var(--oliva)}
+.dep-nome{font-weight:700;font-size:.9rem;color:var(--ameixa);line-height:1.2}
+.dep-meta{font-size:.78rem;color:var(--texto2)}
+
 </style>
 </head>
 <body>
@@ -515,6 +529,60 @@ b,strong{color:var(--grafite)}
         <li><h3>Longo prazo</h3><p>Autonomia para fazer suas escolhas e constância sem o ciclo do efeito sanfona. Sem "começar de novo na segunda".</p></li>
       </ol>
       <p class="nota">Descrição ilustrativa do processo. Resultados variam de pessoa para pessoa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DEPOIMENTOS ===================== -->
+<section class="sec" id="depoimentos" data-bloco="depoimentos">
+  <div class="col">
+    <div class="cartao">
+      <span class="olho">Quem já aplicou a rotina</span>
+      <h2 class="tit">O que mulheres 40+ sentiram ao sair das dietas restritivas</h2>
+      <p class="subit">Menos culpa, mais clareza no prato e constância de verdade</p>
+      <div class="dep-grid">
+        <article class="dep-card">
+          <div>
+            <div class="dep-stars" aria-label="Cinco estrelas">★★★★★</div>
+            <p class="dep-txt" style="margin-top:10px">"Eu vivia no ciclo de comer quase nada durante o dia e atacar doce às 21h. Só de ajustar a proteína no almoço e no lanche com a calculadora, a vontade de beliscar à noite simplesmente acalmou na primeira semana."</p>
+          </div>
+          <div class="dep-aut">
+            <div class="dep-av">CR</div>
+            <div><div class="dep-nome">Cláudia R., 46 anos</div><div class="dep-meta">Curitiba, PR</div></div>
+          </div>
+        </article>
+        <article class="dep-card">
+          <div>
+            <div class="dep-stars" aria-label="Cinco estrelas">★★★★★</div>
+            <p class="dep-txt" style="margin-top:10px">"Achava que depois dos 45 precisava viver de salada e cortar pão para sempre. O sistema da palma da mão deixou tudo tão prático que hoje monto meu prato em dois minutos, até quando almoço em restaurante por quilo."</p>
+          </div>
+          <div class="dep-aut">
+            <div class="dep-av d2">MS</div>
+            <div><div class="dep-nome">Márcia S., 51 anos</div><div class="dep-meta">Campinas, SP</div></div>
+          </div>
+        </article>
+        <article class="dep-card">
+          <div>
+            <div class="dep-stars" aria-label="Cinco estrelas">★★★★★</div>
+            <p class="dep-txt" style="margin-top:10px">"O guia de como nunca mais recomeçar na segunda mudou minha cabeça. Antes eu errava num jantar de sábado e jogava o mês inteiro fora. Agora volto na refeição seguinte sem drama e sinto meu corpo muito mais leve."</p>
+          </div>
+          <div class="dep-aut">
+            <div class="dep-av d3">AP</div>
+            <div><div class="dep-nome">Adriana P., 43 anos</div><div class="dep-meta">Belo Horizonte, MG</div></div>
+          </div>
+        </article>
+        <article class="dep-card">
+          <div>
+            <div class="dep-stars" aria-label="Cinco estrelas">★★★★★</div>
+            <p class="dep-txt" style="margin-top:10px">"Na pré-menopausa eu acordava bem e terminava o dia toda inchada e sem energia. Organizar os macros com comida comum de mercado e seguir os 15 minutos por dia trouxe uma leveza que eu não sentia há anos."</p>
+          </div>
+          <div class="dep-aut">
+            <div class="dep-av">LF</div>
+            <div><div class="dep-nome">Luciana F., 49 anos</div><div class="dep-meta">Porto Alegre, RS</div></div>
+          </div>
+        </article>
+      </div>
+      <p class="nota">Relatos ilustrativos de experiência com a rotina proposta. Resultados variam de pessoa para pessoa.</p>
     </div>
   </div>
 </section>
